@@ -1,0 +1,58 @@
+// // ______________[ For Linux ]______________
+// {
+//     "version": 4,
+//     "configurations": [
+//       {
+//         "name": "STM32F103",
+//         "includePath": [
+//           "${workspaceFolder}/Core/Inc",
+//           "${workspaceFolder}/Drivers/**",
+//           "${workspaceFolder}/Middlewares/**"
+//         ],
+//         "defines": [
+//           "STM32F1xx",
+//           "USE_HAL_DRIVER"
+//         ],
+//         "compilerPath": "/opt/st/stm32cubeide_1.17.0/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.linux64_1.1.0.202410170702/tools/bin/arm-none-eabi-gcc",
+//         "cStandard": "c11",
+//         "cppStandard": "c++17",
+//         "intelliSenseMode": "linux-gcc-arm64",
+//         "browse": {
+//           "path": [
+//             "${workspaceFolder}/Core/Inc",
+//             "${workspaceFolder}/Drivers/**",
+//             "${workspaceFolder}/Middlewares/**"
+//           ],
+//           "limitSymbolsToIncludedHeaders": true
+//         }
+//       }
+//     ]
+//   }
+// ______________[ For Windows ]______________
+{
+  "version": 4,
+  "configurations": [
+    {
+      "name": "STM32F103",
+      "includePath": [
+        "${workspaceFolder}/Core/Inc",
+        "${workspaceFolder}/Drivers/**/*",
+        "${workspaceFolder}/Middlewares/**/*",
+        "C:/ST/STM32CubeIDE_1.18.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/arm-none-eabi/include",
+        "C:/ST/STM32CubeIDE_1.18.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/lib/gcc/arm-none-eabi/13.3.1/include",
+        "C:/ST/STM32CubeIDE_1.18.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/lib/gcc/arm-none-eabi/13.3.1/include-fixed"
+      ],
+      "defines": [
+        "USE_HAL_DRIVER",
+        "STM32F1",
+        "STM32F1xx",
+        "STM32F103xB",
+        "CAN1"
+      ],
+      "compilerPath": "C:/ST/STM32CubeIDE_1.18.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/arm-none-eabi-gcc.exe",
+      "cStandard": "gnu17",
+      "cppStandard": "gnu++14",
+      "intelliSenseMode": "gcc-arm"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+    "files.associations": {
+        "*.css": "tailwindcss",
+        "cmsis_os.h": "c",
+        "freertos.h": "c",
+        "cstdint": "c",
+        "main.h": "c",
+        "kernel.h": "c",
+        "stm32f4xx_hal_conf.h": "c",
+        "stm32f1xx_hal.h": "c",
+        "stm32f1xx_hal_conf.h": "c",
+        "portable.h": "c"
+    },
+    "ros.distro": "rolling",
+    "C_Cpp.errorSquiggles": "enabledIfIncludesResolve"
+}
